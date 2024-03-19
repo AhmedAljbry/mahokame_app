@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:fluttertoast/fluttertoast.dart';
+import 'package:mohakma_app/styles/consts.dart';
 
 
 
@@ -231,4 +232,36 @@ String chosComp(TypeCompState state)
 
  }
  return comp;
+}
+Widget featureButton({String? title, icon}) {
+ return Row(
+  children: [
+   Image.asset(
+    icon,
+    width: 60,
+    fit: BoxFit.fill,
+   ),
+   10.widthBox,
+   title!.text.semiBold.color(darkFontGrey).make(),
+  ],
+ )
+     .box
+     .width(200)
+     .margin(EdgeInsets.symmetric(horizontal: 4))
+     .white
+     .roundedSM
+     .padding(EdgeInsets.all(4))
+     .outerShadow
+     .make();
+}
+
+Widget detilsCard({width, String? count, String? title}) {
+ return Column(
+  mainAxisAlignment: MainAxisAlignment.center,
+  children: [
+   count!.text.bold.color(darkFontGrey).size(16).make(),
+   5.heightBox,
+   title!.text.color(darkFontGrey).make(),
+  ],
+ ).box.height(70).white.rounded.width(width).padding(EdgeInsets.all(4)).make();
 }
