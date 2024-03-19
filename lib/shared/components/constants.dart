@@ -1,4 +1,6 @@
 
+import 'dart:math';
+
 import 'package:flutter/material.dart';
 
 const double sizeTablet = 950;
@@ -15,7 +17,19 @@ Size getSize(BuildContext context) => MediaQuery.of(context).size;
 bool isTv(BuildContext context) {
   return MediaQuery.of(context).size.width > sizeTablet;
 }
+String? uId='';
 
+String generateUniqueID() {
+  const chars = '0123456789';
+  final random = Random();
+  String id = '';
+
+  for (int i = 0; i < 9; i++) {
+    id += chars[random.nextInt(chars.length)];
+  }
+
+  return id;
+}
 /*
 //https://newsapi.org/v2/everything?q=tesla&t&apiKey=b8de2af5b5ed4131941c5f8d6837ed54
 

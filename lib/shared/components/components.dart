@@ -9,7 +9,7 @@ import 'package:fluttertoast/fluttertoast.dart';
 Widget defauletButton({
 
  color=Colors.blue,
- width=100.0,
+ width=200.0,
  double roudes=20.0,
  required  function,
  required String text,
@@ -212,4 +212,23 @@ Color chosecolor(TostState state)
 
  }
  return color;
+}
+enum TypeCompState{Personal,Civil,Criminal}
+String chosComp(TypeCompState state)
+{
+ String  comp;
+ switch(state)
+ {
+  case TypeCompState.Personal:
+   comp="شخصية";
+   break;
+  case TypeCompState.Civil:
+   comp="مدني";
+   break;
+  case TypeCompState.Criminal:
+   comp="جنائي";
+   break;
+
+ }
+ return comp;
 }

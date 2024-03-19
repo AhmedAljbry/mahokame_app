@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "1045245490300",
+    "project_id": "rcsmobile-a1085",
+    "storage_bucket": "rcsmobile-a1085.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1045245490300:android:15c0dc9833801b295085f9",
+        "android_client_info": {
+          "package_name": "com.example.mohakma_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1045245490300-pua7lert91kd3jdfbal4dvq95ng2vb98.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.mohakma_app",
+            "certificate_hash": "c30310e2b4acf0108e70516145a8543b4b835eb9"
+          }
+        },
+        {
+          "client_id": "1045245490300-2qo59viff1vktcudle9rltg3n15v7nsr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqA3Ua6kBn5jYylN976iLczmCdrS1o1fA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1045245490300-2qo59viff1vktcudle9rltg3n15v7nsr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1045245490300:android:a89269bd3f4e99785085f9",
+        "android_client_info": {
+          "package_name": "com.example.mohkamea"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1045245490300-2qo59viff1vktcudle9rltg3n15v7nsr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqA3Ua6kBn5jYylN976iLczmCdrS1o1fA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1045245490300-2qo59viff1vktcudle9rltg3n15v7nsr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1045245490300:android:53db8a62577fd7b65085f9",
+        "android_client_info": {
+          "package_name": "com.example.project"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1045245490300-2qo59viff1vktcudle9rltg3n15v7nsr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqA3Ua6kBn5jYylN976iLczmCdrS1o1fA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1045245490300-2qo59viff1vktcudle9rltg3n15v7nsr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
