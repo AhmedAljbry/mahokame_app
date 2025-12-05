@@ -1,43 +1,57 @@
-# Miscellaneous
-*.class
-*.log
-*.pyc
-*.swp
-.DS_Store
-.atom/
-.buildlog/
-.history
-.svn/
-migrate_working_dir/
-
-# IntelliJ related
-*.iml
-*.ipr
-*.iws
-.idea/
-
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
-
-# Flutter/Dart/Pub related
-**/doc/api/
-**/ios/Flutter/.last_build_id
-.dart_tool/
-.flutter-plugins
-.flutter-plugins-dependencies
-.pub-cache/
-.pub/
-/build/
-
-# Symbolication related
-app.*.symbols
-
-# Obfuscation related
-app.*.map.json
-
-# Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
+mahokame_app/
+├─ lib/
+│  ├─ core/
+│  │  ├─ config/
+│  │  │  ├─ app_config.dart
+│  │  ├─ constants/
+│  │  │  ├─ colors.dart
+│  │  │  ├─ text_styles.dart
+│  │  ├─ routing/
+│  │  │  ├─ app_router.dart
+│  │  ├─ services/
+│  │  │  ├─ api_client.dart       # لو في API للسيرفر
+│  │  │  ├─ local_storage.dart    # لو في SQLite / Hive
+│  │  ├─ utils/
+│  │     ├─ date_formatter.dart
+│  │     ├─ validators.dart
+│  │
+│  ├─ features/
+│  │  ├─ auth/
+│  │  │  ├─ data/
+│  │  │  ├─ domain/
+│  │  │  ├─ presentation/
+│  │  │     ├─ login_screen.dart
+│  │  │     ├─ register_screen.dart
+│  │  ├─ cases/
+│  │  │  ├─ data/          # models + repository + API calls
+│  │  │  ├─ domain/        # use cases / business logic
+│  │  │  ├─ presentation/  # screens + state management
+│  │  │     ├─ cases_list_screen.dart
+│  │  │     ├─ case_details_screen.dart
+│  │  │     ├─ add_case_screen.dart
+│  │  ├─ sessions/
+│  │  │  ├─ presentation/
+│  │  │     ├─ sessions_list_screen.dart
+│  │  ├─ parties/          # الأطراف (مدعي / مدعى عليه / محامي...)
+│  │  ├─ dashboard/
+│  │     ├─ presentation/
+│  │        ├─ dashboard_screen.dart
+│  │
+│  ├─ app.dart
+│  ├─ main.dart
+│
+├─ assets/
+│  ├─ images/
+│  ├─ icons/
+│  ├─ fonts/
+│
+├─ screenshots/
+│  ├─ login.png
+│  ├─ dashboard.png
+│  ├─ case_details.png
+│
+├─ test/
+├─ pubspec.yaml
+├─ analysis_options.yaml
+├─ README.md
+├─ .gitignore
