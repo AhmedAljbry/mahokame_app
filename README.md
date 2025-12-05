@@ -1,77 +1,129 @@
-# Mahkame – Court Case Management System
+# Mahokame – Judicial Digital Services Platform  
+### Developed with Flutter, Firebase, and REST API  
+### Team Leader & Lead Flutter Engineer: **Ahmed Aljbry**
 
-Mahkame is a full-featured court case management system built as a graduation project using **Flutter** for the frontend, **Firebase** for authentication and cloud storage, and a custom **REST API backend** for business logic and data persistence.
+Mahokame is a comprehensive judicial digital services application designed to modernize and digitize core legal services for citizens.  
+The system integrates with **official Ministry of Justice APIs**, and leverages **Flutter**, **Firebase**, and **secure backend communication** to deliver a seamless and efficient user experience.
 
-The app is designed to simulate a real-world court environment:
-
-- It allows registering and managing **cases, parties, and hearing sessions**.
-- It provides a structured workflow for **adding, updating, and tracking** legal cases.
-- It integrates with a backend API to store and retrieve data, while **Firebase Authentication** secures user access.
-
-This is not just a simple UI demo – it is a **multi-screen, data-driven application** that follows a modular architecture suitable for production-style systems.
- ## 🧭 Screens & User Flows
-
-The app consists of multiple screens (modules), each one connected to the backend API and/or Firebase:
-
-### 🔐 Authentication
-
-- **Login Screen**
-  - Built with Flutter form widgets and validation.
-  - Uses **Firebase Authentication** (email/password or custom token) to authenticate users.
-  - On successful login, the app retrieves user information from the backend API.
-
-### ⚖️ Cases Management
-
-- **Cases List Screen**
-  - Displays all cases loaded from the **REST API** (e.g. `/cases` endpoint).
-  - Supports searching and filtering by case number, party name, or status.
-- **Case Details Screen**
-  - Shows full case information: parties, subject, type, court, and current status.
-  - Fetches data from the API using the case ID.
-- **Add / Edit Case Screen**
-  - A Flutter form that allows creating or updating a case.
-  - Sends requests to the backend API (e.g. `POST /cases`, `PUT /cases/{id}`).
-
-### 📅 Sessions (Hearings)
-
-- **Sessions List Screen**
-  - Lists all sessions (hearings) linked to a specific case.
-  - Data is fetched from the API (`/cases/{id}/sessions`).
-- **Add Session Screen**
-  - Allows the user to schedule a new hearing date and time.
-  - Validates date/time on the client side with Flutter, then stores it through the API.
-
-### 👥 Parties (Plaintiffs / Defendants / Lawyers)
-
-- **Parties Management Screen**
-  - View and manage all parties connected to a case.
-  - Each party is a separate entity stored in the backend (e.g. `/parties`).
-  - Linked with cases through relations handled by the API.
-
-### 📊 Dashboard
-
-- **Dashboard / Home Screen**
-  - Built in Flutter using responsive layouts.
-  - Shows summarized statistics retrieved from the API:
-    - Number of open cases
-    - Number of closed cases
-    - Upcoming sessions
-  - Provides quick navigation to cases and sessions modules.
+This project demonstrates a real-world government-grade service, offering multiple legal workflows, service requests, case tracking, documentation submission, and live judicial inquiries.
 
 ---
 
-## 🧱 How Flutter, Firebase, and the API work together
+## 🚀 Key Technologies
+- **Flutter 3** (Cross-platform app)
+- **Firebase Authentication**
+- **Firebase Firestore**
+- **Firebase Cloud Messaging (Push Notifications)**
+- **Firebase Storage**
+- **REST API Integration** (Ministry of Justice Services)
+- **Dio / HTTP Client**
+- **Clean Architecture + MVVM**
+- **Responsive Layout + Professional UI/UX**
 
-- **Flutter**
-  - Handles all UI, navigation, and state management.
-  - Organized into feature-based modules (`auth`, `cases`, `sessions`, `dashboard`).
+---
 
-- **Firebase**
-  - Used mainly for **Authentication** (login, user identity).
-  - Optionally used for **Cloud Storage** (storing documents, attachments, or backups).
+## 🧩 Major Features
 
-- **REST API Backend**
-  - Responsible for the **core business logic**:
-    - Creating, updating, deleting cases and sessions.
-    - Managing parties and their relations to cases.
-  - Flutter app communicates with the API via HTTP calls using a dedicated `ApiClient` service.
+### 🔐 Authentication
+- Secure user login
+- Profile management
+- Integration with Firebase Auth
+
+### ⚖️ Judicial Services
+- Submit lawsuits
+- Submit complaints
+- Upload documents & files
+- Track case status
+- Manage legal appointments
+- Assign or change a lawyer
+- Real-time updates
+
+### 📅 Case Sessions (Court Hearings)
+- View session details
+- Judge name, date, court, litigants
+- Session results
+- Ministry of Justice daily hearings feed
+
+### 👥 User Dashboard
+- My cases
+- Cases assigned to me
+- Services requested
+- Notifications center
+- Personalized statistics
+
+### 📄 Documentation Services
+- Marriage documentation  
+- Divorce documentation  
+- Khul' documentation  
+- Contracts & agreements  
+- Power of attorney issuance  
+- Property transfer documentation  
+
+### 📚 Ministry of Justice Services
+- Laws and legislation
+- Justice services
+- Documentation services
+- Official downloadable forms
+- News and judicial updates
+
+---
+
+## 🧭 Screenshots (Selected Samples Only)
+> These are sample UI screens uploaded for demonstration purposes.
+
+(Place your images here)
+
+---
+
+## 🧱 Application Architecture
+
+The system was built using a **Clean Architecture** approach:
+
+
+- **Presentation Layer** → UI + State Management  
+- **Domain Layer** → Business logic + models  
+- **Data Layer** → API, Firebase, repositories  
+
+This architecture ensures scalability, testability, and clean separation of concerns.
+
+---
+
+## 🧑‍💼 Team Structure
+
+### **Team Leader & Lead Flutter Engineer**
+**Ahmed Aljbry**  
+- Requirements analysis  
+- Architecture design  
+- Team coordination  
+- Code review  
+- API & Firebase integration supervision  
+- Development of core screens  
+
+### **Team Members**
+- **Huthaifa Al-Faqi** – Flutter Developer  
+- **Mohammed Al-Hariri** – Flutter Developer  
+- **Amjad Abyan** – Flutter Developer  
+
+---
+
+## 🔮 Future Enhancements
+- Lawyer portal  
+- Advanced analytics dashboard  
+- AI-based case prediction  
+- Offline mode  
+- Multi-language support  
+- Role-based access control  
+
+---
+
+## 📄 Summary
+Mahokame is a full-scale judicial service platform built with modern development standards, connected to official governmental APIs, and structured for real-world production use.
+
+This system reflects a professional-level engineering approach combining:
+- clean architecture  
+- scalable codebase  
+- advanced integrations  
+- high-security practices  
+
+Led by **Ahmed Aljbry**, the project represents a strong example of team leadership, technical management, and enterprise Flutter engineering.
+
