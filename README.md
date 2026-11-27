@@ -20,6 +20,10 @@
   <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License"/>
 </p>
 
+> 🔗 **Part of the Mahokame Judicial Ecosystem:**  
+> This repository is the **Citizen & Lawyer Client App**.  
+> Looking for the Court Administration & Case Management System? Visit **[System Mohkema (نظام إدارة المحكمة)](https://github.com/AhmedAljbry/system_mohkema)**.
+
 ---
 
 ## 🌟 What is Mahokame?
