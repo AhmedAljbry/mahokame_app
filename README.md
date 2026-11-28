@@ -32,6 +32,21 @@
 
 The platform is powered by **Firebase** (`Auth`, `Cloud Firestore`, and `Firebase Storage`) alongside **BLoC/Cubit** and **GetX** state management to ensure responsive, real-time updates across complaints, consultations, and legal documentation workflows.
 
+## 📱 App Screenshots | لقطات التطبيق
+
+Explore Mahokame's Arabic-first interface, from the user dashboard to electronic services, complaint filing, and lawyer ratings. All screenshots are provided as full-resolution PNG files.
+
+<p align="center">
+  <a href="docs/screenshots/screen-23.png"><img src="docs/screenshots/screen-23.png" alt="User profile dashboard showing case and service summaries | لوحة الملف الشخصي وملخص القضايا والخدمات" width="230"/></a>
+  <a href="docs/screenshots/screen-39.png"><img src="docs/screenshots/screen-39.png" alt="Electronic legal services catalog | فهرس الخدمات القانونية الإلكترونية" width="230"/></a>
+  <a href="docs/screenshots/screen-58.png"><img src="docs/screenshots/screen-58.png" alt="Complaint submission form | نموذج تقديم شكوى" width="230"/></a>
+  <a href="docs/screenshots/screen-61.png"><img src="docs/screenshots/screen-61.png" alt="Lawyer directory with ratings and contact actions | دليل المحامين مع التقييم وخيارات التواصل" width="230"/></a>
+</p>
+
+<p align="center"><sub>Dashboard • Legal services • Complaint filing • Lawyer ratings</sub></p>
+
+Browse the [complete screenshot gallery](docs/APP_SCREENSHOTS.md) for all 39 screens and their descriptions in Arabic and English.
+
 ---
 
 ## ✨ Key Features
